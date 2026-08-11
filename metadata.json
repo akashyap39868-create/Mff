@@ -1,0 +1,6 @@
+{
+  "name": "Zaika Fast Food",
+  "description": "Online ordering and home delivery app for Fast Food, Indian Food, and Chinese items",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
